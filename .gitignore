@@ -1,0 +1,7 @@
+node_modules/
+angular-todo-app/node_modules/
+angular-todo-app/.angular/cache/
+test-results/
+playwright-report/
+dist/
+*.log
